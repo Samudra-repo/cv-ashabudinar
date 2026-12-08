@@ -1,0 +1,61 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-display: 'Poppins', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --red-bright: #ff0000;
+  --red-mid: #bc0202;
+  --red-dark: #830000;
+  --bg-black: #000000;
+  --red-soft: rgba(131, 0, 0, 0.28);
+  --red-border: rgba(188, 2, 2, 0.55);
+  --ink: #ffffff;
+  --ink-body: rgba(255, 255, 255, 0.84);
+  --ink-muted: rgba(255, 255, 255, 0.64);
+  --line: rgba(131, 0, 0, 0.45);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-black);
+  color: var(--ink-body);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+dl,
+dd {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+}
+
+p {
+  font-family: var(--font-sans);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
